@@ -1,11 +1,17 @@
 # news-image-20261204
 
-A one-page front page of the world news of **Friday 4 December 2026**, entered in the
-make.fun bounty "Sum up 4 December's world news in one image".
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/Radz91/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/Radz91/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
-- `entry.png`: the 1024x1024 front page.
-- `tools/render.py`: draws it at build time (Pillow); every story was checked against at
-  least two independent sources.
-- `main.ts`: copies `entry.png` to `/output/entry.png` (Node 22, no dependencies).
+A one-page newspaper front page summing up the world news of Friday 4 December 2026: Kyiv's day of mourning as the lead story, with Iran's Hormuz mine claim, Kim Jong Un's return from China, Sara Duterte's impeachment testimony and Italy's general strike. Every story was checked against at least two independent sources; `tools/render.py` draws the 1024x1024 `entry.png` at build time and `main.ts` (Node 22, no dependencies) copies it to `/output/entry.png`.
 
-Run locally: `mkdir out && MAKEFUN_OUTPUT_DIR=out node main.ts`
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=wrvtd102&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
